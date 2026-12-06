@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <h1>📝 To-Do List</h1>
+
+        <div class="group">
+          <form>
+            <input id="inp" type="text" placeholder="Enter a task" />
+            <div>
+              <button id="btn" type="submit">Add Task</button>
+              <button type="reset">Clear Input</button>
+              <button id="del" type="button">Delete All Tasks</button>
+            </div>
+          </form>
+        </div>
+
+        <div>
+          <ul id="lists"></ul>
+        </div>
+      </section>
+
+      <div class="popup">
+        <h3>Are you sure?</h3>
+        <div style="margin-top: 10px">
+          <button class="dele">⚠️ Delete All</button>
+          <button class="can">✖️ Cancel</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
